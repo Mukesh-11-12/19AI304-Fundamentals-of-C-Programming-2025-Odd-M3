@@ -2,8 +2,8 @@
 
 # IAPR-3 – Module 3: Fundamentals of C Programming
 
-## Name: K RAGAPRIYAN
-## Reg.No: 212225040323
+## Name: MUKESH D 
+## Reg.No: 212224040204
 
 ## Topics Covered
 5. Implementation of one-dimensional arrays and multidimensional arrays.
